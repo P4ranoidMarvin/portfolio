@@ -25,7 +25,7 @@ function Navbar() {
         <a href="#about">درباره من</a>
         <a href="#skills">مهارت‌ها</a>
         <a href="#projects">پروژه‌ها</a>
-        <a href="/" className="language-toggle">
+        <a href="/portfolio/" className="language-toggle">
           EN
           <span className="flag uk-flag">
             <svg viewBox="0 0 60 30" aria-hidden="true">

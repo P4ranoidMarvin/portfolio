@@ -8,12 +8,12 @@ import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
 import PersianApp from "./PersianApp.jsx";
 
+const path = window.location.pathname;
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    {
-      window.location.pathname.startsWith("/fa") 
-      ? <PersianApp /> 
-      : <App />
-    }
+    {path.endsWith("/fa") || path.endsWith("/fa/")
+      ? <PersianApp />
+      : <App />}
   </React.StrictMode>
 );
