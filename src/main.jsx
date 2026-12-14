@@ -12,8 +12,8 @@ const path = window.location.pathname;
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    {path.endsWith("/fa") || path.endsWith("/fa/")
-      ? <PersianApp />
-      : <App />}
+    {
+      path.endsWith("/fa") || path.endsWith("/fa/")? <PersianApp />: <App />
+    }
   </React.StrictMode>
 );
