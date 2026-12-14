@@ -1,0 +1,63 @@
+{
+  "personal": {
+    "name": "حنیف خواجه نژاد",
+    "title": "توسعه‌دهنده نرم‌افزار",
+    "location": "'گلستان، گرگان",
+    "description": "توسعه دهنده بک اند و مهندس نرم افزار",
+    "profileImage": "./assets/porfile.jpg"
+  },
+  "about": {
+    "heading": "درباره من",
+    "description": "توسعه دهنده بک اند، مشتاق برای ساختن همه جور اپلیکیشن ها. بیشترین تجربه من کار با پایتون هستش ولی همینطور با زبان هایی مثل Php, C#, Java, gdscript و دیتابیس های مبتنی بر SQL هم کار کردم. از کار با API ها، طراحی سیستم ها و حل چالش های تکنیکال لذت میبرم! همینطور دوست دارم چیز های جدید یاد بگیرم و تمام وقت دنبال فرصت های هستم که مهارت هام رو گسترش و تقویت کنم و همیشه مشتاقم که برنامه های بدرد بخور بسازم."
+  },
+  "projects": [
+    {
+      "name": "Atomic8ot",
+      "description": "ربات دیسکورد با پایتون",
+      "technologies": ["Python", "Interactions.py"],
+      "github": "https://github.com/P4ranoidMarvin/atomic8ot/tree/old"
+    },
+    {
+      "name": "Portfolio",
+      "description": "همین وبسایت!",
+      "technologies": ["React"],
+      "github": "https://github.com/P4ranoidMarvin/portfolio"
+    },
+    {
+      "name": "وب اسکرپر",
+      "description": "وب اسکرپر با پایتون و سلنیوم برای دوره کارآموزی",
+      "technologies": ["Python", "Selenium", "FastAPI"],
+      "github": "https://github.com/P4ranoidMarvin/seleniumHarvester"
+    }
+  ],
+  "knownLanguages": [
+    {
+      "name": "فارسی",
+      "level": "زبان مادری"
+    },
+    {
+      "name": "انگیلیسی",
+      "level": "پیشرفته - C2"
+    },
+    {
+      "name": "فرانسوی",
+      "level": "مبتدی"
+    }
+  ],
+  "education": [
+    {
+      "institution": "هنرستان نمونه دولتی سرداران",
+      "degree": "دیپلم",
+      "field": "شبکه و نرم افزار",
+      "startDate": "۱۴۰۱",
+      "endDate": "۱۴۰۴"
+    },
+    {
+      "institution": "دانشگاه ملی مهارت گرگان",
+      "degree": "کاردانی",
+      "field": "مهندسی نرم افزار",
+      "startDate": "۱۴۰۴",
+      "endDate": "حال حاضر"
+    }
+  ]
+}

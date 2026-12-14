@@ -1,0 +1,63 @@
+{
+  "personal": {
+    "name": "Hanif Khajehnejad",
+    "title": "Software Engineer",
+    "location": "Golestan, Gorgan",
+    "description": "Mainly a back-end developer, passionate about building all sorts of applications.",
+    "profileImage": "./assets/porfile.jpg"
+  },
+  "about": {
+    "heading": "About Me",
+    "description": "Mainly a back-end developer, passionate about building all sorts of applications. I have the most experience with python but I also have experience with Php, C#, Java, GDscript and SQL databases.\nI love working with APIs, designing systems and solving technical challenges!\nI love exploring new technologies and looking for every opportunity to grow and improve my skills and use it to build useful software."
+  },
+  "projects": [
+    {
+      "name": "Atomic8ot",
+      "description": "A python discord bot.",
+      "technologies": ["Python", "Interactions.py"],
+      "github": "https://github.com/P4ranoidMarvin/atomic8ot/tree/old"
+    },
+    {
+      "name": "Portfolio",
+      "description": "This website you are looking at right now!",
+      "technologies": ["React"],
+      "github": "https://github.com/P4ranoidMarvin/portfolio"
+    },
+    {
+      "name": "Selenium Web Scraper",
+      "description": "A python web scraper for an internship.",
+      "technologies": ["Python", "Selenium", "FastAPI"],
+      "github": "https://github.com/P4ranoidMarvin/seleniumHarvester"
+    }
+  ],
+  "knownLanguages": [
+    {
+      "name": "Persian",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "Fluent - C2"
+    },
+    {
+      "name": "French",
+      "level": "Beginner"
+    }
+  ],
+  "education": [
+    {
+      "institution": "Sardaran Technical and Vocational High School",
+      "degree": "Diploma",
+      "field": "Network, Web and Software Engineering",
+      "startDate": "2022",
+      "endDate": "2025"
+    },
+    {
+      "institution": "National University of Skill",
+      "degree": "Associates",
+      "field": "Software Engineering",
+      "startDate": "2025",
+      "endDate": "Present"
+    }
+  ]
+}

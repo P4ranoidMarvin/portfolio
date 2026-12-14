@@ -1,0 +1,715 @@
+
+/* =================================
+   1. THEME
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+:root {
+  --background: #101820;
+  --surface: #1b2838;
+
+  --primary: #00ff9c;
+  --secondary: #00c8ff;
+  --accent: #ffcc66;
+
+  --text: #d5e8e8;
+  --muted: #8299a8;
+  --border: #456477;
+
+  --shadow: #050a10;
+}
+/* =================================
+   2. GLOBAL
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(
+    -45deg,
+    #080d13,
+    #0b1420,
+    #10101c,
+    #140e20
+  );
+
+  background-size: 400% 400%;
+  animation: gradientMove 18s ease infinite;
+
+  color: var(--text);
+  font-family: 'VT323', monospace;
+  font-size: 22px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background:
+    radial-gradient(circle at 15% 20%, rgba(0, 255, 156, 0.035), transparent 35%),
+    radial-gradient(circle at 85% 75%, rgba(0, 200, 255, 0.04), transparent 35%);
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+section {
+  padding: 65px 0;
+  scroll-margin-top: 30px;
+
+  animation: fadeIn 0.8s ease both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.profile-image {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+a {
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+.portfolio {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px clamp(20px, 5vw, 60px);
+}
+
+/* =================================
+   3. NAVBAR
+================================= */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  padding: 18px 25px;
+  margin: 10px 0 40px;
+
+  background: var(--surface);
+  border: 3px solid var(--border);
+  box-shadow: 5px 5px 0 var(--shadow);
+}
+
+.nav-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.nav-name {
+  color: var(--primary);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+}
+
+.nav-title {
+  color: var(--muted);
+  font-family: 'VT323', monospace;
+  font-size: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.nav-links a {
+  padding: 10px 14px;
+
+  color: var(--secondary);
+  background: var(--background);
+  border: 2px solid var(--border);
+
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+
+  transition: 0.1s;
+}
+
+.nav-links a:hover {
+  color: var(--background);
+  background: var(--primary);
+  border-color: var(--primary);
+
+  transform: translate(-2px, -2px);
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+/* =================================
+   4. SECTIONS
+================================= */
+
+section {
+  padding: 65px 0;
+  scroll-margin-top: 30px;
+}
+
+.section-title {
+  color: var(--primary);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* =================================
+   5. HERO
+================================= */
+
+.hero {
+  min-height: 450px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-subtitle {
+  color: var(--secondary);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  color: var(--primary);
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(22px, 4vw, 38px);
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.hero-content h2 {
+  color: var(--muted);
+  font-family: 'VT323', monospace;
+  font-size: 28px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.hero-description {
+  color: var(--text);
+  max-width: 600px;
+}
+
+.profile-image {
+  width: 220px;
+  height: 220px;
+
+  object-fit: cover;
+
+  border: 4px solid var(--secondary);
+  box-shadow: 6px 6px 0 var(--shadow);
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.button {
+  display: inline-block;
+
+  padding: 12px 18px;
+
+  color: var(--background);
+  background: var(--primary);
+  border: 3px solid var(--primary);
+
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+
+  box-shadow: 4px 4px 0 var(--shadow);
+  transition: 0.1s;
+}
+
+.button:hover {
+  color: var(--primary);
+  background: var(--background);
+
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+
+.button.secondary {
+  color: var(--secondary);
+  background: transparent;
+  border-color: var(--secondary);
+}
+
+.button.secondary:hover {
+  color: var(--background);
+  background: var(--secondary);
+}
+
+/* =================================
+   6. ABOUT
+================================= */
+
+#about p {
+  max-width: 800px;
+  color: var(--text);
+}
+
+/* =================================
+   7. SKILLS
+================================= */
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  display: inline-block;
+
+  padding: 8px 14px;
+
+  color: var(--primary);
+  background: var(--surface);
+  border: 2px solid var(--border);
+
+  box-shadow: 3px 3px 0 var(--shadow);
+
+  font-family: 'VT323', monospace;
+  font-size: 22px;
+
+  transition: 0.15s;
+}
+
+.skill:hover {
+  color: var(--background);
+  background: var(--primary);
+  border-color: var(--primary);
+
+  transform: translateY(-2px);
+}
+
+/* =================================
+   8. PROJECTS
+================================= */
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  padding: 22px;
+
+  background: var(--surface);
+  border: 3px solid var(--border);
+
+  box-shadow: 5px 5px 0 var(--shadow);
+  transition: 0.15s;
+}
+
+.project-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.project-card h3 {
+  color: var(--primary);
+  font-family: 'Press Start 2P', monospace;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.project-card p {
+  flex-grow: 1;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.technologies span {
+  padding: 3px 8px;
+
+  color: var(--secondary);
+  background: var(--background);
+  border: 1px solid var(--border);
+
+  font-size: 18px;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 20px;
+
+  color: var(--secondary);
+  font-size: 20px;
+}
+
+.project-card a:hover {
+  color: var(--primary);
+}
+
+/* =================================
+   9. FOOTER
+================================= */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  padding: 30px 0;
+  margin-top: 40px;
+
+  color: var(--muted);
+  border-top: 2px solid var(--border);
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.footer-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #8299a8;
+  font-size: 24px;
+
+  transition: color 0.2s, transform 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+
+/* =================================
+   10. RESPONSIVE
+================================= */
+
+@media (max-width: 950px) {
+  .projects-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .nav-brand {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links {
+    justify-content: center;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 30px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .profile-image {
+    width: 170px;
+    height: 170px;
+  }
+
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #8299a8;
+  font-size: 27px;
+
+  transition: color 0.2s, transform 0.2s;
+}
+
+.social-links a:hover {
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.languages-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.language {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  min-width: 140px;
+  padding: 12px 18px;
+
+  background: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 3px 3px 0 var(--shadow);
+
+  transition: 0.15s;
+}
+
+.language:hover {
+  border-color: var(--secondary);
+  transform: translateY(-3px);
+}
+
+.language-name {
+  color: var(--primary);
+  font-size: 24px;
+}
+
+.language-level {
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.hero-content h1::after {
+  content: "";
+  display: inline-block;
+
+  width: 15px;
+  height: 1em;
+
+  background: var(--primary);
+  margin-left: 10px;
+
+  vertical-align: baseline;
+  transform: translateY(-4px);
+
+  animation: cursorBlink 1s steps(2, start) infinite;
+}
+
+@keyframes cursorBlink {
+  to {
+    visibility: hidden;
+  }
+}
+
+::selection {
+  color: var(--background);
+  background: var(--primary);
+}
+
+::-moz-selection {
+  color: var(--background);
+  background: var(--primary);
+}
+
+
+.language-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px !important;
+}
+
+.flag {
+  display: inline-block;
+  width: 22px;
+  height: 15px;
+  flex-shrink: 0;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Iran */
+.iran-flag {
+  background: linear-gradient(
+    to bottom,
+    #239f40 0%,
+    #239f40 33.33%,
+    white 33.33%,
+    white 66.66%,
+    #da0000 66.66%,
+    #da0000 100%
+  );
+  border: none;
+  border-radius: 3px;
+}
+
+
+/* United Kingdom */
+.uk-flag {
+  width: 22px;
+  height: 15px;
+  display: inline-flex;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: none;
+  border-radius: 3px;
+}
+
+.uk-flag svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.education-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.education-card {
+  display: flex;
+  gap: 25px;
+  padding: 25px;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 5px 5px var(--shadow);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.education-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+}
+
+.education-date {
+  color: var(--secondary);
+  min-width: 100px;
+  font-size: 18px;
+}
+
+.education-content h3 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.education-content h4 {
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+
+.education-content p {
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

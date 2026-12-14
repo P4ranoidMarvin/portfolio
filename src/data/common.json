@@ -1,0 +1,25 @@
+{
+  "skills": [
+    "Python",
+    "PHP",
+    "Java",
+    "GDScript",
+    "Kotlin",
+    "C#",
+    "JavaScript",
+    "React",
+    "HTML",
+    "CSS",
+    "MySQL",
+    "SQLite",
+    "Git",
+    "Docker",
+    "Linux"    
+  ],
+  "socials": {
+    "github": "https://github.com/P4ranoidMarvin",
+    "linkedin": "linkedin.com/in/hanif-khajehnejad",
+    "email": "hanifkhajehnejad@proton.me",
+    "duolingo": "https://www.duolingo.com/profile/Atomic8oy"
+  }
+}
