@@ -19,7 +19,7 @@ function Navbar() {
         <a href="#about">ABOUT</a>
         <a href="#skills">SKILLS</a>
         <a href="#projects">PROJECTS</a>
-        <a href="/fa/" className="language-toggle">
+        <a href="/portfolio/fa/" className="language-toggle">
           FA
           <span className="flag iran-flag">
             <i></i>
