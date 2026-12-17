@@ -79,12 +79,6 @@ function Hero() {
           </a>
         </div>
       </div>
-
-      <img
-        src={profileImage}
-        alt="Profile"
-        className="profile-image"
-      />
     </section>
   );
 }

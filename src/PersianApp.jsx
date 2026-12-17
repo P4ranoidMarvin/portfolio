@@ -78,12 +78,6 @@ function Hero() {
           </a>
         </div>
       </div>
-
-      <img
-        src={profileImage}
-        alt="تصویر پروفایل"
-        className="profile-image"
-      />
     </section>
   );
 }
